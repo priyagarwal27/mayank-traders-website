@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mayank Traders, Acer Exclusive Store at Saket Tower, SP Verma Road, Patna. Laptops and computers. Call or WhatsApp 9693832271.">
+  <title>Mayank Traders | Acer Exclusive Store, Patna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Mayank <span>Traders</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Acer Exclusive Store, Patna. Opened October 2026</p>
+        <h1>Acer laptops and computers on SP Verma Road</h1>
+        <p class="lead">Visit Mayank Traders at Saket Tower to see our laptops and computers in person, or call and WhatsApp us for models and prices.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+919693832271">Call Now</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/919693832271?text=Hello%20Mayank%20Traders%2C%20I%20want%20to%20know%20about%20laptops%20and%20computers." target="_blank" rel="noopener">WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="offer-title">
+      <div class="container">
+        <h2 id="offer-title">What we offer</h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>Laptops</h3>
+            <p>Laptops for study, work and gaming. Come and see the models on display, or ask us about what is available.</p>
+          </article>
+          <article class="card">
+            <h3>Computers</h3>
+            <p>Desktop computers for home, study and office use. Visit the shop or call to ask about what is available.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" aria-labelledby="visit-title">
+      <div class="container">
+        <h2 id="visit-title">Visit us</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Address</h3>
+            <p>Saket Tower, SP Verma Road<br>Patna, Bihar</p>
+          </div>
+          <div class="card">
+            <h3>Opening hours</h3>
+            <p>Monday to Saturday<br>11:00 AM to 8:00 PM</p>
+          </div>
+        </div>
+        <p><a class="btn btn-outline" href="#contact">Get in touch</a></p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2>About us</h2>
+        <div class="about-grid">
+          <div>
+            <h3>Our story</h3>
+            <p>Mayank Traders is an Acer Exclusive Store on SP Verma Road in Patna. We opened on 21 October 2026 and sell laptops and computers. We are a local shop you can walk into, ask questions and see the products yourself.</p>
+            <h3>Who we serve</h3>
+            <p>Anyone in Patna looking for a laptop or computer, whether for study, work or gaming.</p>
+          </div>
+          <aside class="owner-card">
+            <h3>Mayank Agarwal</h3>
+            <p>Owner, Mayank Traders</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section id="products" class="section">
+      <div class="container">
+        <h2>Products</h2>
+        <p class="lead-dark">Choose a category. For current models and prices, call, WhatsApp or visit the shop.</p>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="laptops">Laptops</button>
+          <button class="filter-btn" data-filter="computers">Computers</button>
+        </div>
+
+        <div class="grid grid-2" id="productGrid">
+          <article class="card product" data-category="laptops">
+            <h3>Laptops</h3>
+            <p>Seen on display in the shop: Acer Nitro V and Acer Predator Helios Neo 16. Ask us about other models.</p>
+            <p class="price">Prices: call, WhatsApp or visit the shop.</p>
+            <button class="btn btn-primary enquire" data-product="Laptops">Enquire on WhatsApp</button>
+          </article>
+
+          <article class="card product" data-category="computers">
+            <h3>Computers</h3>
+            <p>Desktop computers on display in the shop. Ask us about the available models.</p>
+            <p class="price">Prices: call, WhatsApp or visit the shop.</p>
+            <button class="btn btn-primary enquire" data-product="Computers">Enquire on WhatsApp</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact us</h2>
+        <div class="contact-grid">
+
+          <form id="contactForm" class="card form" novalidate>
+            <h3>Send us a message</h3>
+            <p class="small">Your message opens in WhatsApp so you can send it to us directly.</p>
+
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <span class="error" id="nameError" aria-live="polite"></span>
+
+            <label for="phone">Your phone number <span class="optional">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric">
+            <span class="error" id="phoneError" aria-live="polite"></span>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="For example: I am looking for a laptop for studies." required></textarea>
+            <span class="error" id="messageError" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-whatsapp">Send via WhatsApp</button>
+          </form>
+
+          <div class="contact-info">
+            <div class="card">
+              <h3>Shop details</h3>
+              <ul class="info-list">
+                <li><strong>Phone / WhatsApp:</strong> <a href="tel:+919693832271">9693832271</a></li>
+                <li><strong>Email:</strong> <a href="mailto:mayanktraders672@gmail.com">mayanktraders672@gmail.com</a></li>
+                <li><strong>Address:</strong> Saket Tower, SP Verma Road, Patna, Bihar</li>
+                <li><strong>Hours:</strong> Monday to Saturday, 11:00 AM to 8:00 PM</li>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/mayanktraders2025" target="_blank" rel="noopener">@mayanktraders2025</a></li>
+              </ul>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="tel:+919693832271">Call</a>
+                <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Saket+Tower+SP+Verma+Road+Patna" target="_blank" rel="noopener">Get directions</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Photo viewer (opens when a gallery photo is tapped) -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Mayank Traders</strong>
+        <p>Acer Exclusive Store, Patna. Opened October 2026.</p>
+      </div>
+      <div>
+        <p>Saket Tower, SP Verma Road, Patna</p>
+        <p>Mon to Sat, 11:00 AM to 8:00 PM</p>
+      </div>
+      <div>
+        <p><a href="tel:+919693832271">9693832271</a></p>
+        <p><a href="mailto:mayanktraders672@gmail.com">mayanktraders672@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/mayanktraders2025" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Mayank Traders. Website made as a student project with the owner's permission.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
